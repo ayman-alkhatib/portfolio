@@ -1,6 +1,6 @@
 function Hero () {
   return (
-    <div>
+    <div id="hero">
       <h1>hero</h1>
     </div>
   );

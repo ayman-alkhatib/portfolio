@@ -1,9 +1,9 @@
-function About () {
+function About() {
   return (
     <div>
-      <h1>About</h1>
+      about me
     </div>
-  );
-};
+  )
+}
 
-export default About;
+export default About

@@ -1,6 +1,6 @@
 function Skills () {
   return (
-    <div>
+    <div id="skills">
       <h1>skills</h1>
     </div>
   );
