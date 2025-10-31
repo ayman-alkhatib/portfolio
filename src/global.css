@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Utility container classes */
+/*
+    .container: centered content with responsive max-widths and horizontal padding.
+    .container-fluid: full-width container that keeps horizontal padding.
+    Usage: <div class="container"> ... </div>
+*/
+.container{
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+/* sensible max-width breakpoints */
+@media (min-width: 576px){
+    .container{ max-width: 540px; }
+}
+@media (min-width: 768px){
+    .container{ max-width: 720px; }
+}
+@media (min-width: 992px){
+    .container{ max-width: 920px; }
+}
+@media (min-width: 1200px){
+    .container{ max-width: 1140px; }
+}
+
+.container-fluid{
+    width: 100%;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+.container--no-gutters{
+    padding-left: 0;
+    padding-right: 0;
+}
